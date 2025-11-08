@@ -1,0 +1,3 @@
+﻿  laba6.cpp
+H:\2 курс\ЛАвИC\laba6\laba6.cpp(454,15): warning C4244: аргумент: преобразование "time_t" в "unsigned int", возможна потеря данных
+  laba6.vcxproj -> H:\2 курс\ЛАвИC\laba6\Debug\laba6.exe
